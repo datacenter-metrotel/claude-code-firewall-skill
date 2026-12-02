@@ -1,0 +1,21 @@
+{
+  "created": "2026-11-30T12:00:00-03:00",
+  "updated": "2026-11-30T12:00:00-03:00",
+  "name": "001-claude-anthropic-api",
+  "description": "Claude Code -> API de Anthropic (imprescindible para que funcione)",
+  "action": "allow",
+  "duration": "always",
+  "operator": {
+    "operand": "list",
+    "data": "",
+    "type": "list",
+    "list": [
+      {"operand": "process.path", "data": "/usr/bin/claude", "type": "simple", "list": null, "sensitive": false},
+      {"operand": "dest.host", "data": "^((.*\\.)?anthropic\\.com|(.*\\.)?claude\\.ai)$", "type": "regexp", "list": null, "sensitive": false}
+    ],
+    "sensitive": false
+  },
+  "enabled": true,
+  "precedence": true,
+  "nolog": false
+}
